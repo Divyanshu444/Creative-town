@@ -1,0 +1,125 @@
+@media (max-width: 1199px) {
+  :root { --frame: 86vw; }
+  .section-heading, .projects .section-heading { grid-template-columns: 37% 40% 1fr; }
+  .signature span { font-size: 33px; }
+  .about-title h2 { font-size: 3.1vw; }
+  .about-info p { font-size: .895rem; }
+  .signature { margin-top: 22px; }
+  .notes > div:first-child { min-height: 168px; }
+}
+@media (max-width: 980px) {
+  :root { --frame: 89vw; }
+  .main-nav { display: none; }
+  .services .slide { flex-basis: 37%; }
+  .about-grid { grid-template-columns: 42% 1fr; gap: 18px 5%; }
+  .about-grid .photo-box { grid-row: span 2; height: 100%; aspect-ratio: auto; }
+  .about-title h2 { font-size: 3.8vw; max-width: none; }
+  .about-title .label { margin-bottom: 12px; }
+  .about-info { position: relative; }
+  .signature { margin-top: 18px; }
+  .projects .section-heading, .section-heading { grid-template-columns: 42% 39% 1fr; }
+  .journal .section-heading { grid-template-columns: 50% 42%; }
+  .section-copy { padding: 0; font-size: 13px; }
+  .room-card { aspect-ratio: 1.4; }
+  .room-card h3 { max-width: 8em; }
+  .footer-main { grid-template-columns: 49% 46%; }
+  .footer-title svg { width: 42px; }
+
+
+  .exposures .photo { object-position: 71% center; }
+  .hero p { width: min(310px, 52%); }
+  .hero-detail { margin-inline: 2%; }
+}
+@media (max-width: 760px) {
+  :root { --frame: 89vw; --space: 52px; --gap: 14px; }
+  .hero-links { font-size: 10px; }
+  .section-heading, .projects .section-heading { grid-template-columns: 1fr auto; gap: 18px; margin-bottom: 26px; }
+  .section-heading .controls { grid-row: 1; grid-column: 2; align-self: end; }
+  .section-heading .section-copy { grid-column: 1 / -1; max-width: 440px; }
+  .section-copy p { max-width: none; }
+  .section-heading h2 { max-width: 10em; }
+
+  .section-heading .label { margin-bottom: 12px; }
+  .journal .section-heading { grid-template-columns: 1fr; }
+  .journal .section-heading h2 { max-width: 12em; }
+  .principles .frame { grid-template-columns: 1fr; }
+  .notes > div:first-child { min-height: 0; max-width: 490px; }
+  .notes p { font-size: 29px; }
+  .principles .dots { justify-content: start; margin-left: -9px; }
+  .footer-main { grid-template-columns: 1fr; gap: 42px; }
+  .footer-nav { grid-template-columns: 36% 1fr; }
+  .footer-nav div a { padding-block: 3px; }
+  .footer-title { border-top: 1px solid #ffffff29; padding-top: 34px; }
+  .faq { grid-template-columns: 1fr; gap: 15px; }
+  .tour-inner .frame { flex-direction: column; gap: 24px; align-items: start; }
+  .tour { aspect-ratio: 1.5; }
+
+  .tour-photos .photo { object-fit: contain; }
+  .tour-photos { bottom: 17%; }
+  .tour-inner { background: linear-gradient(transparent 49%, #150a04f5 83%); }
+}
+@media (max-width: 680px) {
+  .topbar-inner { min-height: 66px; }
+  .brand { gap: 7px; }
+  .brand span { font-size: 13px; }
+  .brand small { font-size: 7px; }
+  .brand svg { width: 22px; height: 31px; }
+  .bar-actions { gap: 11px; }
+  .menu-trigger { width: 40px; }
+  .menu-trigger span { width: 24px; }
+  .menu-trigger span:last-child { width: 16px; }
+  .consult { font-size: .72rem; padding-inline: 12px; gap: 6px; min-height: 42px; }
+  .hero-inner { min-height: clamp(600px, 85svh, 800px); padding-top: clamp(126px, 19svh, 202px); }
+  .exposures .photo { object-position: 50% 75%; }
+  .hero::after { background: linear-gradient(180deg,#23140f91,#24150b66 42%,#29190d28 64%,#130904af); }
+  .hero h1 { font-size: 10.45vw; line-height: 1; }
+  .hero-detail { flex-direction: column; gap: 21px; align-items: start; margin: 24px 0 48px; }
+  .hero p { width: min(315px, 85%); font-size: .875rem; }
+  .hero-links { display: grid; grid-template-columns: repeat(3,1fr); align-items: start; gap: 12px; }
+  .hero-links a { gap: 3px; font-size: 10px; padding-block: 18px; max-width: 110px; }
+  .hero-links a:nth-child(2) { justify-self: center; }
+  .hero-links a:last-child { justify-self: end; }
+  .hero-links svg { width: 13px; }
+  .about-grid { grid-template-columns: 1fr; gap: 25px; }
+  .about-title { grid-row: 1; }
+  .about-title h2 { font-size: 33px; max-width: 11em; }
+  .about-grid .photo-box { height: auto; aspect-ratio: 1.15; grid-row: 2; }
+  .about-info p { font-size: 14px; }
+  .signature span { font-size: 37px; }
+  .process { grid-template-columns: 1fr 1fr; row-gap: 26px; }
+  .process span { font-size: 30px; }
+  .process h3 { margin-top: 6px; }
+  .section-heading h2 { font-size: clamp(24px, 6.6vw, 32px); }
+  .section-copy { font-size: 14px; }
+  .services .slide { flex-basis: 73%; }
+  .slide { flex-basis: 100%; }
+  .room-card { aspect-ratio: 1.35; }
+  .principles .photo { object-position: 30% 50%; }
+  .principles::after { background: #1d100ba1; }
+  .notes p { font-size: clamp(24px, 6.4vw, 30px); }
+  .notes > div:first-child { min-height: 194px; }
+  .notes .dots { margin-top: 7px; }
+
+  .journal-list { grid-template-columns: 1fr; gap: 37px; }
+  .journal-card .photo-box { aspect-ratio: 1.26; margin-bottom: 18px; }
+  .journal-card h3 { font-size: 22px; }
+  .journal-card p { margin-bottom: 14px; }
+  .play { width: 62px; }
+  .play svg { width: 20px; }
+  .legal { text-align: left; padding-left: 5.5vw; font-size: 11px; }
+  .legal .circle { right: 5.5vw; }
+}
+@media (max-width: 375px) {
+  .hero-links { gap: 5px; }
+  .hero-links a { font-size: 9px; }
+  .hero-links svg { width: 10px; }
+}
+@media (max-height: 480px) and (orientation: landscape) {
+  .tour-inner .frame { flex-direction: row; align-items: end; }
+  .caption h2 { font-size: 23px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+  *:not(.progress) { animation: none !important; }
+}

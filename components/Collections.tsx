@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react'
 import { services, type Service } from '@/lib/services'
 import { projects, type Project } from '@/lib/projects'
+import Films from './Films'
 import Photo from './Photo'
 
 export function ServiceCard({ service }: { service: Service }) {
@@ -33,11 +34,11 @@ export function Collection({ type }: { type: 'projects' | 'services' }) {
     <div className="frame">
       <div className="section-heading">
         <div>
-          <span className="label">{rooms ? 'Design concepts' : 'Our services'}</span>
-          <h2>{rooms ? 'Inside the rooms' : 'Interiors, from plan to finish'}</h2>
+          <span className="label">{rooms ? 'Client projects' : 'Our services'}</span>
+          <h2>{rooms ? 'Inside our work' : 'Interiors, from plan to finish'}</h2>
         </div>
         <div className="section-copy">
-          <p>{rooms ? 'Explore four interior concepts. Select a room to see how its lighting, materials and layout work together.' :
+          <p>{rooms ? 'See how the details come together in our clients’ homes and workspaces, one short film at a time.' :
           'From a single piece of furniture to a complete renovation, we plan each detail around the way you use your space.'}</p>
           <Link className="text-link" href={'/' + type}>View all {type}<ArrowUpRight size={14}/></Link>
         </div>
@@ -47,21 +48,20 @@ export function Collection({ type }: { type: 'projects' | 'services' }) {
         </div>
       </div>
     </div>
-    <div className={rooms ? 'frame' : 'bleed'}>
+    {rooms ? <div className="frame"><Films viewportRef={ref}/></div> : <div className="bleed">
       <div className="viewport" ref={ref}>
         <div className="track">
-          {rooms ? projects.map(project => <div className="slide" key={project.slug}><RoomCard project={project}/></div>)
-          : services.map(service => <div className="slide" key={service.slug}><ServiceCard service={service}/></div>)}
+          {services.map(service => <div className="slide" key={service.slug}><ServiceCard service={service}/></div>)}
         </div>
       </div>
-    </div>
+    </div>}
   </section>
 }
 
 export function ProjectGrid() {
   const [active, setActive] = useState('All')
   return <>
-    <div className="filters" role="group" aria-label="Project type">
+    <div className="filters" role="group" aria-label="Design concept type">
       {['All', 'Residential', 'Commercial'].map(filter => <button key={filter}
         aria-pressed={filter === active} onClick={() => setActive(filter)}>{filter}</button>)}
     </div>

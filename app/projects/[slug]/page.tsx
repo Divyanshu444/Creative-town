@@ -22,7 +22,7 @@ export default async function ProjectPage(route: Route) {
   const room = await findProject(route)
   const next = projects[(projects.indexOf(room) + 1) % projects.length]
   return <div className="frame subpage">
-    <PageHeading label={'Projects / ' + room.type + ' concept'} back="/projects" title={room.name} intro={room.intro}/>
+    <PageHeading label={'Projects / ' + room.type + ' concept'} back="/projects#concepts" title={room.name} intro={room.intro}/>
     <RoomDetails room={room}/>
     {room.slug === 'sunlit-table' && <TableViewer/>}
     <div><TextLink href={'/projects/' + next.slug}>Next room · {next.name}</TextLink></div>

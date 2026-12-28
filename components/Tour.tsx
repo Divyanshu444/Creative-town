@@ -39,7 +39,7 @@ export default function Tour() {
         <div className="tour-inner">
           <div className="frame">
             <div className="caption" key={scene.slug}>
-              <span className="label">Room tour &nbsp; 0{index+1} / 04</span>
+              <span className="label">Design concepts &nbsp; 0{index+1} / 04</span>
               <h2>{scene.name}</h2>
               <Link className="text-link" href={'/projects/' + scene.slug} onClick={() => dialog.current?.close()}>Explore room <ArrowUpRight size={16}/></Link>
             </div>

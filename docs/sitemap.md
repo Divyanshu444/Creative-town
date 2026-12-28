@@ -12,7 +12,7 @@ The home page introduces the Varanasi studio, then offers two paths. Visitors ca
 │   ├── /services/furniture       Furniture & decor selection
 │   ├── /services/concept         Concept development
 │   └── /services/renovation      Renovation & planning
-├── /projects                     Design concepts, filter by type
+├── /projects                     Client films, then #concepts with filters
 │   ├── /projects/gallery-house   Modern minimalist living room
 │   ├── /projects/stone-studio    Contemporary reception
 │   ├── /projects/sunlit-table    Dining room
@@ -24,7 +24,7 @@ The home page introduces the Varanasi studio, then offers two paths. Visitors ca
 └── /contact                      Consultation brief, four phones, email and map
 ```
 
-18 indexable HTML pages. Each detail links to its collection, a related page and contact. The menu and footer link to every collection. Project types, the tour, open questions, carousel positions and brief selections are interface states. They do not create indexable pages. The contact page accepts a service or concept selection and uses the base page as its canonical URL.
+18 indexable HTML pages. Each detail links to its collection, a related page and contact. The menu and footer link to every collection. Project types, the tour, open questions, carousel positions and brief selections are interface states. They do not create indexable pages. The contact page accepts a service, film, furniture or concept selection and uses the base page as its canonical URL.
 
 ## Supporting routes
 
@@ -37,4 +37,4 @@ The 3D furniture study sits at /#furniture and opens from /services/furniture an
 
 ## Content boundaries
 
-Use the supplied English business details. Treat room designs as illustrative studies. Use process steps and design principles instead of sales figures, awards or unverified client quotes. The brief opens an editable email addressed to the studio. A copy option and phone links support visitors without a configured email app.
+Use the supplied English business details. Keep the seven [client films](portfolio.md) separate from the four illustrative room studies. Use process steps and design principles instead of sales figures, awards or unverified client quotes. The brief opens an editable email addressed to the studio. A copy option and phone links support visitors without a configured email app.

@@ -1,0 +1,124 @@
+/* Project films use the original camera orientation in the player. */
+.projects .slide { flex-basis: calc(100% / 3); }
+.film-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
+.film-card {
+  width: 100%; aspect-ratio: 4 / 5; color: white; text-align: left; outline-offset: -4px;
+  display: grid; place-items: center;
+}
+.film-card::before {
+  content: ''; position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(to top, #180d07d9, #180d0744 20%, transparent 42%);
+}
+.film-card .play {
+  width: 56px; border: 1px solid #ffffff80; z-index: 1; padding-left: 3px;
+  background: #291a1166; backdrop-filter: blur(12px);
+}
+.film-card .play svg { width: 18px; }
+.film-card .kitchen-cover { object-position: center 87%; }
+.film-card .dining-cover { object-position: center 72%; }
+.film-caption {
+  position: absolute; bottom: 0; left: 0; right: 0; padding: clamp(14px,1.65vw,25px);
+  z-index: 1; display: flex; justify-content: space-between; align-items: end; gap: 10px;
+}
+.film-name {
+  font: 470 clamp(19px, 1.6vw, 25px)/1.06 var(--display);
+  letter-spacing: -.036em; text-transform: uppercase; text-wrap: balance;
+}
+.film-length { font-size: .8rem; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.feature-film { grid-column: 1 / -1; aspect-ratio: 2.18; }
+.feature-film .play { width: clamp(64px, 6vw, 82px); }
+.feature-film .play svg { width: 24px; height: 24px; }
+.feature-film .film-name { font-size: clamp(24px, 2.3vw, 36px); }
+.feature-film .film-caption { padding: 3%; }
+.concepts { margin-top: var(--space); padding-top: calc(var(--space) * .75); border-top: 1px solid var(--line); }
+.concepts > p { margin-block: 18px; max-width: 55ch; }
+
+.film-dialog { background: var(--paper); width: min(92vw, 870px, 48dvh + 420px); max-height: 94dvh; }
+.film-dialog::backdrop { background: #190e08bf; }
+.film-layout { display: grid; grid-template-columns: min(48dvh, 50%) 1fr; }
+.film-screen {
+  display: grid; place-items: center; aspect-ratio: 9 / 16;
+  width: 100%; color: white; background: #160f0b; overflow: hidden;
+}
+.film-screen video { display: block; width: 100%; height: 100%; object-fit: contain; min-width: 0; min-height: 0; }
+.film-screen p { padding: 24px; }
+.film-screen a { text-decoration: underline; }
+.film-close { position: absolute; top: 14px; right: 14px; z-index: 1; background: var(--coffee); }
+.film-info { display: flex; flex-direction: column; justify-content: center; padding: clamp(25px, 3.4vw, 50px); gap: 40px; }
+.film-info .label { color: var(--brown); }
+.film-info h2 { font-size: clamp(28px, 2.9vw, 40px); text-wrap: balance; }
+.film-info p { max-width: 54ch; margin-top: 16px; }
+.film-actions { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.film-actions .text-link { margin-top: 0; padding: 12px 0; }
+.wide-film { width: min(92vw, 940px, 122dvh); }
+.wide-film .film-layout { display: block; }
+.wide-film .film-screen { aspect-ratio: 16 / 9; }
+.wide-film .film-info { display: grid; grid-template-columns: 1fr auto; padding: 28px 34px; }
+.wide-film .film-info h2 { font-size: clamp(24px, 2.25vw, 32px); }
+.wide-film .film-info p { margin-top: 10px; }
+.wide-film .label { margin-bottom: 10px; }
+.wide-film .film-actions { flex-direction: column-reverse; align-items: flex-end; justify-content: center; }
+@media (hover: hover) {
+  .film-card:hover .photo { transform: scale(1.045); }
+  .film-card:hover .play { background: var(--coffee); transform: scale(1.07); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .film-dialog[open] { animation: rise .32s var(--ease) backwards; }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .film-card .play { background: var(--coffee); }
+}
+@media (max-width: 880px) {
+  .projects .slide { flex-basis: 50%; }
+  .film-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .film-info { padding: 56px 24px 24px; gap: 20px; }
+  .film-info p { font-size: .92rem; }
+  .film-close { top: 8px; right: 8px; }
+  .wide-film .film-info { padding: 20px; }
+}
+@media (max-width: 680px) {
+  .projects .slide { flex-basis: 80%; }
+  .film-grid { gap: 10px; }
+  .film-grid .film-card:not(.feature-film) { aspect-ratio: 2 / 3; }
+  .film-grid .film-caption { padding: 13px; gap: 6px; }
+  .film-grid .film-name { font-size: clamp(14px, 3.7vw, 21px); }
+  .film-grid .film-length { font-size: .69rem; }
+  .film-grid .play { width: 44px; }
+  .film-grid .play svg { width: 15px; }
+  .film-grid .feature-film { aspect-ratio: 1.48; }
+  .feature-film .film-name { font-size: clamp(18px, 4.7vw, 25px); }
+  .feature-film .play { width: 56px; }
+  .feature-film .play svg { width: 19px; }
+  .film-grid .film-card:not(.feature-film) .film-caption { flex-direction: column; align-items: start; }
+}
+@media (max-width: 700px) and (orientation: portrait) {
+  .film-dialog { width: min(94vw, 480px); max-height: 96dvh; }
+  .film-layout { display: block; }
+  .film-dialog:not(.wide-film) .film-screen { aspect-ratio: auto; height: min(165vw, 96dvh - 224px); }
+  .film-dialog .film-info { display: block; padding: 18px; }
+  .film-dialog .film-info h2 { font-size: 23px; }
+  .film-info .label { margin-bottom: 8px; font-size: .66rem; }
+  .film-dialog .film-info p { margin-top: 9px; font-size: .86rem; line-height: 1.45; }
+  .film-dialog .film-actions { flex-direction: row; justify-content: space-between; align-items: center; gap: 6px; margin-top: 12px; }
+  .film-actions .text-link { font-size: .66rem; }
+  .film-actions .controls { gap: 6px; }
+}
+@media (min-width: 701px) and (max-height: 790px) {
+  .wide-film { width: min(92vw, 110dvh); }
+  .wide-film .film-info { padding: 18px 25px; gap: 20px; }
+  .wide-film .film-info p { font-size: .9rem; line-height: 1.45; }
+}
+@media (max-height: 580px) and (orientation: landscape) {
+  .film-dialog { width: min(94vw, 52dvh + 420px); }
+  .film-dialog .film-layout { display: grid; grid-template-columns: 49dvh 1fr; }
+  .wide-film { width: min(96vw, 1100px); }
+  .wide-film .film-layout { grid-template-columns: minmax(0, 1fr) min(40vw, 350px); }
+  .film-dialog .film-info { display: flex; padding: 42px 18px 14px; gap: 12px; }
+  .film-dialog .film-info h2 { font-size: 21px; }
+  .film-dialog .label { margin-bottom: 6px; }
+  .film-dialog .film-actions { flex-direction: row; align-items: center; gap: 6px; justify-content: space-between; }
+  .film-dialog .film-info p { font-size: .8rem; margin-top: 7px; }
+  .film-actions .text-link { font-size: .65rem; }
+  .film-dialog .film-screen { aspect-ratio: auto; height: 88dvh; }
+  .film-dialog .film-screen video { max-height: 88dvh; }
+}

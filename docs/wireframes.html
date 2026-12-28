@@ -13,7 +13,7 @@
 <section class="grey"><div class="row"><b><small>Services</small>Design solutions made for living</b><div>Scope and index ↗</div>◯ ◯</div></section>
 <div class="strip grey"><div class="photo">…</div><div class="photo"><span>Commercial</span></div><div class="photo"><span>Furniture</span></div><div class="photo"><span>Concept</span></div><div class="photo">…</div></div>
 <section class="photo wide"><div class="row"><small>Studio principles</small><b>Rotating design notes<br>• · ·</b></div></section>
-<section><div class="row"><b><small>Projects</small>Spaces that inspire</b><div>Concepts and index ↗</div>◯ ◯</div><div class="row"><div class="photo"><span>Room title ↗<br>Category</span></div><div class="photo"><span>Room title ↗<br>Category</span></div></div></section><section class="grey"><div class="row"><div class="photo"><span>3D table / drag to turn</span></div><div>Finish / length / chairs<br><em>Add to my brief</em></div></div></section>
+<section><div class="row"><b><small>Client projects</small>Inside our work</b><div>Film collection ↗</div>◯ ◯</div><div class="row"><div class="photo"><span>▶ Kitchen<br>0:08</span></div><div class="photo"><span>▶ Dining<br>0:15</span></div><div class="photo"><span>▶ Pendants<br>0:14</span></div></div></section><section class="grey"><div class="row"><div class="photo"><span>3D table / drag to turn</span></div><div>Finish / length / chairs<br><em>Add to my brief</em></div></div></section>
 <section class="photo" style="min-height:265px"><span><em>▶</em><br>Interactive room tour</span></section>
 <section><div class="row"><b>FAQ</b><div>Question 1　＋<hr>Question 2　＋<hr>Question 3　＋<hr>Question 4　＋<hr>Question 5　＋</div></div></section>
 <section class="grey"><div class="row"><b>Insights from our design studio</b>Journal ↗</div><div class="row"><div class="photo"><span>Layout ↗</span></div><div class="photo"><span>Finishes ↗</span></div><div class="photo"><span>Lighting ↗</span></div></div>Article titles / Summary / Reading metadata</section>
@@ -24,7 +24,7 @@
 <section><b>About / Mission</b><div class="photo"></div>Intro, signature and studio link<div class="four"><div>01 Discover</div><div>02 Plan</div><div>03 Detail</div><div>04 Install</div></div></section>
 <section class="grey"><b>Services</b>Overview　← →<div class="photo"><span>Swipe service ↔</span></div></section>
 <section class="photo"><span>Principle<br>• · ·</span></section>
-<section><b>Design concepts</b>Overview　← →<div class="photo"><span>Room ↗</span></div></section><section class="grey"><div class="photo"><span>3D table / rotate</span></div>Wood / length / chairs<br><em>Add to my brief</em></section>
+<section><b>Client projects</b>View all ↗　← →<div class="photo"><span>▶ Swipe films</span></div></section><section class="grey"><div class="photo"><span>3D table / rotate</span></div>Wood / length / chairs<br><em>Add to my brief</em></section>
 <section class="photo"><span>▶ Tour</span></section>
 <section><b>FAQ</b>Five disclosure rows　＋</section><section class="grey"><b>Journal ↗</b>Three stacked image links and summaries</section>
 <footer>Brand　 ↑<br>Menu　Services<br>Contact details</footer></article></div></main>
@@ -37,12 +37,12 @@ const frames=[
 ['Studio',['<b>Studio introduction</b>Designer and local practice','*Studio interior','Approach / four steps','FAQ / Contact ↗']],
 ['Services',['<b>Services</b>Overview','*Five image links / service name + scope ↗','Contact ↗']],
 ['Service detail × 5',['<b>Service title</b>Scope and introduction','*Service image','Three areas of work','Enquire about this service ↗ / Related concept ↗']],
-['Projects',['<b>Design concepts</b>','<em>All　Residential　Commercial</em>','*Two columns of project images / titles ↗','Contact ↗']],
+['Projects',['<b>Client projects</b>','*▶ Featured apartment film','*Six portrait films / play / duration','<b>Design concepts</b>','<em>All　Residential　Commercial</em>','*Two columns of project images / titles ↗','Contact ↗']],
 ['Concept detail × 4',['<b>Room name</b>Type and design intention','*Room view with selectable points','<em>Detail 1　Detail 2　Detail 3</em>Material or layout explanation','Brief with this inspiration ↗ / Next room ↗']],
 ['Journal',['<b>Design journal</b>','*Three image links / category and reading time','Titles, summaries and article links ↗']],
 ['Article × 3',['<b>Article headline</b>Introduction','*Related room','Three subheads with practical advice','Related service ↗ / Journal ↗']],
 ['Contact',['<b>Get in touch</b>Studio address, map, four numbers, email','<em>Name / Interest / Project description</em>','<em>Open email draft ↗</em> Copy brief / feedback']]
 ];frames.forEach(([title,s])=>frame('templates',title,s))
-const states=[['Navigation drawer',['<b>Menu　×</b>','Six main pages ↗','Direct call or email ↗']],['Room tour',['*Full-screen moving interior / Close ×','Room name / chapter progress','<em>Previous　Play or pause　Next</em> Explore room ↗']],['Carousels and FAQ',['Previous / next / touch drag cycles through images','Select a principle dot to read its text','Question − / answer expanded / close to collapse']],['Form and recovery',['Missing required fields → focus first error','Valid brief → email draft or copy confirmation','404 → Home ↗']]];states.forEach(([title,s])=>frame('states',title,s))
+const states=[['Navigation drawer',['<b>Menu　×</b>','Six main pages ↗','Direct call or email ↗']],['Film player',['*Project film / pause / seek / full screen / close ×','Title and design detail','<em>Previous　Next</em> Plan a similar space ↗']],['Room tour',['*Full-screen moving interior / Close ×','Room name / chapter progress','<em>Previous　Play or pause　Next</em> Explore room ↗']],['Carousels and FAQ',['Previous / next / touch drag cycles through images','Select a principle dot to read its text','Question − / answer expanded / close to collapse']],['Form and recovery',['Missing required fields → focus first error','Valid brief → email draft or copy confirmation','404 → Home ↗']]];states.forEach(([title,s])=>frame('states',title,s))
 frame('states','Furniture designer',['*Draggable 3D table / Add chairs / Overhead view / Reset / Close ×','<em>Oak　Walnut　Ash</em>','<em>160 cm　200 cm　240 cm</em>','Add selection to brief ↗'])
 </script></html>

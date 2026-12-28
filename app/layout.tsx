@@ -7,6 +7,7 @@ import './globals.css'
 import './pages.css'
 import './responsive.css'
 import './experience.css'
+import './work.css'
 
 const display = localFont({
   src: '../node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2',

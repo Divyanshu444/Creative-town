@@ -22,7 +22,7 @@ Desktop, aligned to a shared grid          Phone, single column
 [                                  ]      [ day | evening           ]
 [ residential   office   planning  ]      [ three service links     ]
 
-[ approach / services / concepts   ]      [ swipe room studies      ]
+[ approach / services / films      ]      [ swipe client films      ]
 [ table model   | finish & length  ]      [ model, then controls    ]
 [ full width room tour             ]      [ room tour               ]
 ```

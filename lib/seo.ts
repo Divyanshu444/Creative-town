@@ -7,9 +7,9 @@ const configured = process.env.SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTIO
 export const base = new URL(configured || 'http://localhost:3000')
 export const url = (path: string) => new URL(path, base).href
 
-export function pageMeta(title: string, description: string, path: string, photo: PhotoName = 'living', article = false): Metadata {
+export function pageMeta(title: string, description: string, path: string, photo: PhotoName | `/work/${string}.webp` = 'living', article = false): Metadata {
   const fullTitle = title + ' | ' + studio.name
-  const image = url('/images/' + photo + '.webp')
+  const image = url(photo.startsWith('/') ? photo : '/images/' + photo + '.webp')
   return {
     title: fullTitle, description, alternates: { canonical: path },
     openGraph: { title: fullTitle, description, url: path, siteName: studio.name, locale: 'en_IN', type: article ? 'article' : 'website', images: [image] },
